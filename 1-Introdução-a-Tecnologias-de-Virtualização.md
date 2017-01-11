@@ -1,5 +1,3 @@
-# Introdução a Tecnologias de Virtualização
-
 Docker é uma implementação das tecnologias de virtualização baseadas em containers.
 
 ## Mundo Pré-Virtualização
