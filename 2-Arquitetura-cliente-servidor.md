@@ -1,5 +1,3 @@
-# Arquitetura cliente-servidor
-
 O Docker utiliza uma arquitetura cliente-servidor em que o _Daemon_ é o servidor. O usuário não interage diretamente com o _Daemon_, mas sim com o cliente Docker. O cliente Docker é a interface primária de uso do Docker. Ele recebe comandos do usuário e se comunica com o Docker _Deamon_.
 
 Há dois tipos de cliente Docker: _command line_ e o _Kitematic_ (um cliente Docker com interface gráfica).
