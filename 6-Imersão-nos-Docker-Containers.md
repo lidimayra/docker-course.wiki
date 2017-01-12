@@ -21,7 +21,9 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 Para exibir todos os _containers_ locais (incluindo os que não estiverem em atividade), deve-se acrescentar a opção `-a` ao comando.
 
 Para que impedir que o _container_ seja armazenado após a sua execução:
-`$ sudo docker --rm busybox:1.24 sleep 1`
+```
+$ sudo docker --rm busybox:1.24 sleep 1
+```
 
 Para especificar um nome para o _container_:
 ```
