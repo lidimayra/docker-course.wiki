@@ -1,6 +1,6 @@
 O _container_ será criado a partir de uma imagem. A imagem usada aqui se chama _buybox_.
 
-- Acesse o [Docker Hub](https://hub.docker.https://hub.docker.com/https://hub.docker.com/com/)
+- Acesse o [Docker Hub](https://hub.docker.com)
 - Busque por `busybox`
 - Selecione a primeira opção (oficial)
 
