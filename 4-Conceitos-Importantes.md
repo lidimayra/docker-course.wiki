@@ -2,7 +2,7 @@
 - Templates _read only_ usados na criação de _containers_.
 - Criadas utilizando o comando _build_, tanto por nós quanto por outros usuários do docker.
 - Podem se tornar muito grandes e, por este motivo, são compostas de camadas de outras imagens, permitindo assim que uma quantidade mínima de dados seja manipulada de cada vez.
-- São armazenadas em um Docker _registry_ (e.g: StockerHub).
+- São armazenadas em um Docker _registry_ (e.g: DockerHub).
 
 ## Containers
 - Considerando que uma imagem fosse uma classe, poderíamos pensar no container como uma instância da classe.
