@@ -6,7 +6,7 @@
 
 ## Containers
 - Considerando que uma imagem fosse uma classe, poderíamos pensar no container como uma instância da classe.
-- São leves e encapsulamentos portáteis de ambientes para rodar aplicações.
+- São encapsulamentos leves e portáteis de ambientes para rodar aplicações.
 - São criados a partir de imagens. Dentro de um container, estão todos os binários e dependências necessárias para rodar uma aplicação.
 
 ## Registries
