@@ -29,3 +29,5 @@ Para acessar o log, basta utilizar o comando `docker logs <id>`
 ```
 $ sudo docker logs b734d150e196
 ```
+
+* b734d150e196 é a ID do container. Pode ser encontrada ao listar os containers com o comando `docker ps`.
