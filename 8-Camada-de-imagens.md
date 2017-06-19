@@ -18,6 +18,8 @@ A imagem busybox consiste de duas camadas. A camada base é para adicionar um ar
 Quando um container é criado, é adicionada uma nova e fina camada gravável no topo da pilha subjacente.
 Esta camada é geralmente chamada de camada gravável do container. Todas as alterações feitas no container em execução (como criação/modificação/remoção de arquivos) são escritas nessa camada.
 
+A principal diferença entre um container e uma imagem é a camada gravável no topo. Qualquer escrita que adicione ou modifique dados existentes é armazenada nesta camada.
+
 Quando um container é apagado, a camada gravável é apagada também, porém a imagem subjacente se mantém inalterada, pois cada container possui a sua própria camada gravável, onde as alterações são armazenadas.
 
 Múltiplos containers podem compartilhar acesso à mesma imagem subjacente e ainda assim possuir seus próprios dados.
