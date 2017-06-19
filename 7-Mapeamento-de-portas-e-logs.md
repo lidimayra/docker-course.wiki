@@ -2,12 +2,14 @@ Será utilizada a imagem do Tomcat. Tomcat é um servidor web open source que ex
 
 Acesse a página da [imagem do Tomcat (oficial)](https://hub.docker.com/_/tomcat/) no Docker Hub.
 
-Conforme descrito na página, sabe-se que o Tomcat utiliza a porta 8080 por padrão. É possível expor a porta dentro do _container_ e mapeá-la para uma outra porta no host utilizando a opção `-p`.
-
+Conforme descrito na página, sabe-se que o Tomcat utiliza a porta 8080 por padrão. Ou seja, ao executarmos:
 ```
 $ docker run -it --rm tomcat:8.0
 ```
 
+A porta `8080` será utilizada.
+
+É possível mapear uma outra porta no host utilizando a opção `-p`.
 ```
 $ docker run -it --rm -p 8888:8080 tomcat:8.0
 ```
