@@ -48,3 +48,19 @@ RUN apt-get update && apt-get install -y \
 
 CMD ["echo", "hello world"]
 ```
+
+Após realizar o build desta imagem, cada vez que um container for executado, a mensagem `hello world` será exibida.
+
+```
+$ docker run 744259b4b985
+hello world
+```
+
+É possível sobrescrever as instruções `CMD` em tempo de execução. Ao chamar `docker run` é possível especificar um comando diferente a ser executado.
+
+```
+$ docker run 744259b4b985 echo "hello docker"
+hello docker
+```
+
+## Docker Cache
