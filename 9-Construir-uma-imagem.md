@@ -90,3 +90,14 @@ Como neste exemplo o path desejado é o diretório corrente, é possível utiliz
 
 Ao construir a imagem, é possível acompanhar o processo no output.
 Primeiro, o build context é enviado ao Docker daemon. Então, o client Docker transfere todos os arquivos no build context (neste caso, o diretório atual) da máquina local para o Docker daemon.
+
+O Docker daemon roda cada instrução dentro de um container.
+Um container é um processo gravável que registra as mudanças do sistema de arquivos em uma imagem (no caso do exemplo, instala um programa). Uma vez que o docker registra estas alterações e comitta, o container é removido. Ou seja, para cada instrução:
+1 - O Docker cria um container
+2 - Executa a instrução
+3 - Commita uma nova camada sobre a imagem
+4 - Remove o container
+
+Basicamente, containers são efêmeros. São utilizados para gravar camadas de imagem, e uma vez que esta gravação é finalizada, o container é descartado.
+
+As imagens são persistentes e _read only_.
