@@ -69,9 +69,9 @@ O docker roda as instruções de um Dockerfile em ordem. A primeira instrução 
 
 A instrução `RUN` especifica um comando a ser executado. Os comandos utilizados podem ser qualquer comando utilizado em um terminal Linux.
 
-Exemplo de um Dockerfile utilizando como base a imagem `debian:jesse`, que instala git e vim.
+Exemplo de um Dockerfile utilizando como base a imagem `debian:jessie`, que instala git e vim.
 ```
-FROM debian:jesse
+FROM debian:jessie
 RUN apt-get update
 # É importante lembrar de utilizar a opção `-y` aqui, dado que não será possível responder ao prompt.
 RUN apt-get install -y git
