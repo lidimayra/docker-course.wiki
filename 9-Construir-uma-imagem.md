@@ -1,6 +1,6 @@
 Há duas formas de construir uma imagem Docker:
-- Commitar as mudanças feitas em um container
-- Escrever um Dockerfile
+- Commitar as mudanças feitas em um container para fazer uma imagem nova
+- Escrever um Dockerfile para construir uma imagem
 
 ## Commitar as mudanças feitas em um container
 
@@ -10,12 +10,14 @@ Há duas formas de construir uma imagem Docker:
 3. Realize o commit das alterações feitas no container
 
 ### Exemplo
+Será utilizada a imagem do debian, tag _jessie_ (verificada no [repositório oficial](https://hub.docker.com/_/debian/))
 
 ```
 $ sudo docker run -it debian:jessie
 # apt-get update && apt-get install -y git
 # exit
 ```
+* O parâmetro `-y` foi utilizado para confirmar automaticamente os prompts.
 
 Agora é necessário realizar o commit do container como uma nova imagem docker
 
@@ -23,7 +25,7 @@ O comando `docker commit` salva as alterações no sistema de arquivos do contai
 
 `docker commit <container_ID> <repository_name:tag>`
 
-Utilize o `docker ps -a` para obter a ID do container
+Utilize o `docker ps -a` para obter a ID do container que foi executado.
 
 ```
 $ sudo docker commit faecc2596687 lidimayra/debian:1.00
@@ -40,14 +42,17 @@ lidimayra/debian    1.00                1dedfb3343c8        11 seconds ago      
 debian              jessie              19134a8202e7        4 weeks ago         123.1 MB
 ```
 
-É possível perceber que a imagem recém-criada possui um tamanho maior que a original devido às alterações realizadas no sistema de arquivos.
+É possível perceber que a imagem recém-criada possui um tamanho maior que a original pois o sistema de arquivos foi extendido.
 
+As imagens são feitas de camadas de sistemas de arquivos.
 A camada base desta nova imagem é a imagem debian.
+E a camada base foi extendida com uma nova camada. Por isso, um espaço maior do disco é utilizado.
 
 Para rodar um container baseado nesta nova imagem:
 ```
 $ sudo docker run -it lidimayra/debian:1.00
 ```
+Ao acessar o shell neste container, é possível perceber que o git está instalado. As alterações comittadas persistem nesta nova imagem.
 
 ## Escrever um Dockerfile
 Um Dockerfile é um documento de texto que contém todas as instruções fornecidas pelos usuários para construir uma imagem. Uma instrução pode ser instalar um programa, adicionar um código fonte, especificar o comando para rodar ao iniciar o container, entre outros.
