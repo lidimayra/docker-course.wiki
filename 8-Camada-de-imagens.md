@@ -2,6 +2,8 @@ As camadas são empilhadas umas sobre as outras e formam uma base para o sistema
 
 Cada imagem pode ser composta de diversas camadas e cada camada é uma imagem.
 
+A imagem que se encontra abaixo de todas as outras é chamada de imagem base.
+
 É possível checar o set completo de camadas utilizando o comando `docker history`
 Exemplo utilizando o busybox:
 ```
@@ -13,7 +15,7 @@ IMAGE               CREATED             CREATED BY                              
 
 A imagem busybox consiste de duas camadas. A camada base é para adicionar um arquivo e a segunda camada é para rodar o _bash_.
 
-Quando um container é criado, é adicionada uma nova camada gravável no topo da pilha subjacente.
+Quando um container é criado, é adicionada uma nova e fina camada gravável no topo da pilha subjacente.
 Esta camada é geralmente chamada de camada gravável do container. Todas as alterações feitas no container em execução (como criação/modificação/remoção de arquivos) são escritas nessa camada.
 
 Quando um container é apagado, a camada gravável é apagada também, porém a imagem subjacente se mantém inalterada, pois cada container possui a sua própria camada gravável, onde as alterações são armazenadas.
