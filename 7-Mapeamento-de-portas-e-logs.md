@@ -16,7 +16,7 @@ Quando fazemos `-p 8888:8080`, estamos expondo a porta do container (`8080`) e m
 
 Desta forma, o servidor Tomcat pode ser acessado utilizando a url do host na porta mapeada. Se o sistema operacional utilizado é o Linux ou se o Docker utilizado for o Docker for Mac/Docker for Windows, o host nesse caso seria o _localhost_. Caso o Docker Toolbox esteja em uso, o host é o Linux da máquina virtual rodando o docker.
 
-Na maioria dos casos, principalmente em produção, os containers são rodados em produção. Então, aplicando o `-d` descrito no tópico anterior:
+Na maioria dos casos, principalmente em produção, os containers são rodados em produção. Então, aplicando o `-d` (_detached mode_) descrito no tópico anterior:
 
 ```
 $ sudo docker run -it -d -p 8888:8080 tomcat:8.0
