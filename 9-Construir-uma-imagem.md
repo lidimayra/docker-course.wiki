@@ -64,3 +64,29 @@ Um Dockerfile não deve possuir extensão e deve ser denominado `Dockerfile` (co
 ```
 $ touch Dockerfile
 ```
+
+O docker roda as instruções de um Dockerfile em ordem. A primeira instrução deve ser `FROM` para especificar a imagem base a ser utilizada.
+
+A instrução `RUN` especifica um comando a ser executado. Os comandos utilizados podem ser qualquer comando utilizado em um terminal Linux.
+
+Exemplo de um Dockerfile utilizando como base a imagem `debian:jesse`, que instala git e vim.
+```
+FROM debian:jesse
+RUN apt-get update
+# É importante lembrar de utilizar a opção `-y` aqui, dado que não será possível responder ao prompt.
+RUN apt-get install -y git
+RUN apt-get install -y vim
+```
+
+As instruções não são _case sensitive_, entretanto, a convenção é que elas sejam escritas em caixa alta para que seja mais fácil diferenciá-las dos argumentos.
+
+Após salvar o Dockerfile, é necessário construir a imagem utilizando o comando `docker build`. Este comando utiliza as instruções contidas no Dockerfile para construir a imagem. É possível passar uma tag utilizando a opção `-t`. É necessário para um _path_ para o _build context_.
+
+Este path especifica onde buscar os arquivos para o contexto do _build_ no Docker daemon.
+
+Como neste exemplo o path desejado é o diretório corrente, é possível utilizar o `.` como path.
+
+`$ docker build -t lidimayra/debian .`
+
+Ao construir a imagem, é possível acompanhar o processo no output.
+Primeiro, o build context é enviado ao Docker daemon. Então, o client Docker transfere todos os arquivos no build context (neste caso, o diretório atual) da máquina local para o Docker daemon.
