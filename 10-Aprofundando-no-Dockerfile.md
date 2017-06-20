@@ -152,7 +152,7 @@ $ docker run -it f0fd395fd312
 abc.txt
 ```
 
-Instrução `ADD`
+## Instrução `ADD`
 - Similar ao `COPY`, porém permite não apenas copiar os arquivos, mas também realizar o download de um arquivo da internet e copiar para o container.
 - Possui a habilidade de extrair arquivos compactados automaticamente. Se o argumento _src_ for um arquivo local em um formato compactado reconhecido, é extraído no caminho especificado no sistema de arquivos do container.
 
