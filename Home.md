@@ -12,3 +12,4 @@
 9. [Construir uma imagem](Construir-uma-imagem)
 10. [Aprofundando no Dockerfile](Aprofundando-no-Dockerfile)
 11. [Push de imagens para o Docker Hub](Push-de-imagens-para-o-Docker-Hub)
+12. [Conteinerização de uma Aplicação Web](Conteinerização-de-uma-Aplicação-Web)
