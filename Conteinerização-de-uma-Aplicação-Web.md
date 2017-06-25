@@ -1,5 +1,3 @@
-# Conteinerização de uma Aplicação Web
-
 Este tópico aborda a conteinerização de uma aplicação web simples escrita em Python, com o uso do Framework Flask. Todas as dependências são gerenciadas pelo Docker, portanto, não é necessário ter Python ou Flask instalados localmente.
 
 Para iniciar, é necessário clonar o projeto disponível [neste link](https://github.com/jleetutorial/dockerapp).
