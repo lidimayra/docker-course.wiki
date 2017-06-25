@@ -45,7 +45,7 @@ if __name__ == '__main__':
 ```
 
 Dockerfile:
-```docker
+```dockerfile
 # Utiliza o Python 3.5 como imagem base
 FROM python:3.5
 
