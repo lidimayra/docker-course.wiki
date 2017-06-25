@@ -104,8 +104,8 @@ c92e902acd1a83237b82b116a9c280393a55cc28aac2f36436363287c81fc173
 Desta forma, é possível acessar a aplicação através do endereço http://localhost:5000.
 
 ## `docker exec`
-Também é possível logar no container. Para isso utilizamos o comando `docker exec`.
-`docker exec` permite executar um comando em um container que esteja em execução.
+Também é possível logar no container. Para isso utilizamos o comando `docker exec`, que permite executar
+um comando em um container que esteja em execução.
 
 A opção `-it` possibilita executar o comando em modo interativo. Em seguida é necessário
 passar o id do container e, por último, o comando a ser executado. Neste caso, `bash`
