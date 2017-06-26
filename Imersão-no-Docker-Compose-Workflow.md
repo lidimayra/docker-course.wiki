@@ -74,7 +74,7 @@ Starting dockerapp ... done
 Para remover os containers, é utilizado o comando `rm`
 
 ```
-$ dco rm
+$ docker-compose rm
 Going to remove dockerapp_dockerapp_1, dockerapp_redis_1
 Are you sure? [yN] y
 Removing dockerapp_dockerapp_1 ... done
