@@ -18,4 +18,4 @@ f6adc05ad62c        host                     host                local
 819f7ac0f16c        none                     null                local
 ```
 
-Por padrão, 3 networks são criadas quando o Docker é instalado: _bridge_, _host_ e _none_.
+Por padrão, três networks são criadas quando o Docker é instalado: _bridge_, _host_ e _none_.
