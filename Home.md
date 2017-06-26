@@ -22,3 +22,4 @@
 ## Docker Networking
 1. [Introdução ao Docker Networking](Introdução-ao-Docker-Networking)
 2. [None Network](None-Network)
+3. [Bridge Network](Bridge-Network)
