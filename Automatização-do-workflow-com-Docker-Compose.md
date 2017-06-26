@@ -5,7 +5,7 @@ O Docker Compose é uma ferramenta para definir e executar aplicações Docker c
 Se o Docker for instalado utilizando o Docker Toolbox, o Docker Compose é instalado junto, caso contrário, é necessário instalá-lo seguindo as instruções disponíveis no [site](https://docs.docker.com/compose/install/).
 
 docker-compose.yml
-```dockercompose
+```docker-compose
 # Utiliza o formato mais recomendado com suporte a volumes e networks
 version '2'
 
