@@ -46,6 +46,7 @@ services:
 ```
 
 **Por que não é necessário declarar a relação entre os serviços (dockerapp e redis)?**
+
 Isso ocorre porque a versão 2 do docker-compose suporta docker networks, que
 permite que os containers sejam descobertos pelo nome automaticamente. Todo serviço consegue alcançar qualquer outro serviço pelo nome. Desta forma, o uso de container
 links não é mais necessário.
