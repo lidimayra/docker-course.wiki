@@ -7,7 +7,7 @@ Se o Docker for instalado utilizando o Docker Toolbox, o Docker Compose é insta
 docker-compose.yml
 ```dockerfile
 # Utiliza o formato mais recomendado com suporte a volumes e networks
-version '2'
+version: '2'
 
 # Especifica os serviços a serem utilizados.
 services:
