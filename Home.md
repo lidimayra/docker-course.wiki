@@ -18,4 +18,6 @@
 2. [Implementação de um serviço de key-value lookup](Implementação-de-um-serviço-de-key-value-lookup)
 3. [Automatização do workflow com Docker Compose](Automatização-do-workflow-com-Docker-Compose)
 4. [Imersão no Docker Compose Workflow](Imersão-no-Docker-Compose-Workflow)
-5. [Introdução ao Docker Networking](Introdução-ao-Docker-Networking)
+
+## Docker Networking
+1. [Introdução ao Docker Networking](Introdução-ao-Docker-Networking)
