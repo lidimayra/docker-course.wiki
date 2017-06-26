@@ -19,7 +19,7 @@ dockerapp_redis_1       docker-entrypoint.sh redis ...   Up      6379/tcp
 Outro comando útil é o `docker-compose logs`, que exibe logs agregados para os containers. Ao utilizar a opção `-f` é possível acompanhar os logs.
 
 ```
-$ dco logs -f
+$ docker-compose logs -f
 Attaching to dockerapp_dockerapp_1, dockerapp_redis_1
 dockerapp_1  |  * Running on http://0.0.0.0:5000/ (Press CTRL+C to quit)
 redis_1      |                 _._                                                  
