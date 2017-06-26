@@ -86,7 +86,7 @@ Um workflow típico no docker-compose geralmente envolve alterações no código
 Abra o _Dockerfile_ e altere o nome do usuário admin para o seu nome.
 
 Dockerfile
-```
+```dockerfile
 FROM python:3.5
 RUN pip install Flask==0.11.1 redis==2.10.5
 RUN useradd -ms /bin/bash lidi
