@@ -27,3 +27,4 @@
 5. [Definição de Container Networks com Docker Compose](Definição-de-Container-Networks-com-Docker-Compose)
 
 ## Criação de uma Pipeline de Integração Contínua
+1. [Escrita e execução de testes unitários dentro de containers]
