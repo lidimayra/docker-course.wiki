@@ -28,3 +28,4 @@
 
 ## Criação de uma Pipeline de Integração Contínua
 1. [Escrita e execução de testes unitários dentro de containers](Escrita-e-execução-de-testes-unitários-dentro-de-containers)
+2. [Introdução a Integração Contínua](Introdução-a-Integração-Contínua)
