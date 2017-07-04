@@ -33,7 +33,7 @@ test:
 ```
 
 - Realize o push do projeto docker app contendo o arquivo `circle.yml`
-- Realize o login no circleci.com com a sua conta do GitHub.
+- Realize o login no [circleci.com](https://www.circleci.com) com a sua conta do GitHub.
 - Adicione o projeto
 
 O build será iniciado em seguida. Cada vez que alterações forem enviadas para o repositório remoto, uma build é iniciada automaticamente.
