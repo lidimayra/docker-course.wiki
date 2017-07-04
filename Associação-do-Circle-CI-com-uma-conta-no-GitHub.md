@@ -3,7 +3,7 @@ Associação do Circle CI com uma conta no GitHub
 Os passos para o build do Circle CI são definidos no arquivo `circle.yml`, que deve ser armazenado no diretório raiz do repositório git.
 
 circle.yml
-```
+```yml
 # A seção machine configura a máquina virtual no servidor de integração
 # contínua que executa os testes
 machine:
