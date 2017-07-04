@@ -30,3 +30,4 @@
 1. [Escrita e execução de testes unitários dentro de containers](Escrita-e-execução-de-testes-unitários-dentro-de-containers)
 2. [Introdução a Integração Contínua](Introdução-a-Integração-Contínua)
 3. [Associação do Circle CI com uma conta no GitHub](Associação-do-Circle-CI-com-uma-conta-no-GitHub)
+4. [Publicação de imagens Docker a partir do Circle CI](Publicação-de-imagens-Docker-a-partir-do-Circle-CI)
