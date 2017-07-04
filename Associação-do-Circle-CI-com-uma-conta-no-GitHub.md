@@ -1,7 +1,9 @@
+Associação do Circle CI com uma conta no GitHub
+
 Os passos para o build do Circle CI são definidos no arquivo `circle.yml`, que deve ser armazenado no diretório raiz do repositório git.
 
 circle.yml
-```yml
+```
 # A seção machine configura a máquina virtual no servidor de integração
 # contínua que executa os testes
 machine:
@@ -17,6 +19,7 @@ machine:
 # de lingugagem do projeto. Aqui o docker-compose é instalado.
 dependencies:
   pre:
+    - sudo pip install --upgrade pip
     - sudo pip install docker-compose
 
 # A seção test define como os testes devem ser executados.
@@ -28,3 +31,9 @@ test:
     - docker-compose run dockerapp python test.py
 
 ```
+
+- Realize o push do projeto docker app contendo o arquivo `circle.yml`
+- Realize o login no circleci.com com a sua conta do GitHub.
+- Adicione o projeto
+
+O build será iniciado em seguida. A cada commit enviado para o repositório remoto, uma build é iniciada automaticamente.
