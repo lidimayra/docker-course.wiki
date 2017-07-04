@@ -36,4 +36,4 @@ test:
 - Realize o login no circleci.com com a sua conta do GitHub.
 - Adicione o projeto
 
-O build será iniciado em seguida. A cada commit enviado para o repositório remoto, uma build é iniciada automaticamente.
+O build será iniciado em seguida. Cada vez que alterações forem enviadas para o repositório remoto, uma build é iniciada automaticamente.
