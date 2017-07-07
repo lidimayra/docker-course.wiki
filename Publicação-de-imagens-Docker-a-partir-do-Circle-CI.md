@@ -20,6 +20,9 @@ Próximo passo: adicionar as intruções de publicação de imagem no arquivo ci
 machine:
   pre:
     - curl -sSL https://s3.amazonaws.com/circle-downloads/install-circleci-docker.sh | bash -s -- 1.10.0
+    - pip install --upgrade pip
+    - pip install docker-compose
+
   services:
     - docker
 
