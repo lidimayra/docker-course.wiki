@@ -50,8 +50,8 @@ deployment:
       # local é prefixado pelo nome do diretório corrente (o nome do repositório git).
       # A tag $CIRCLE_SHA1 é uma variável de ambiente pré-configurada no Circle CI: seu
       # valor é definido de acordo com o commit mais recente do repositório
-      - docker tag docker-course_dockerapp $DOCKER_HUB_USER_ID/dockerapp:$CIRCLE_SHA1
-      - docker tag docker-course_dockerapp $DOCKER_HUB_USER_ID/dockerapp:latest
+      - docker tag dockercourse_dockerapp $DOCKER_HUB_USER_ID/dockerapp:$CIRCLE_SHA1
+      - docker tag dockercourse_dockerapp $DOCKER_HUB_USER_ID/dockerapp:latest
       - docker push $DOCKER_HUB_USER_ID/dockerapp:$CIRCLE_SHA1
       - docker push $DOCKER_HUB_USER_ID/dockerapp:latest
 ```
