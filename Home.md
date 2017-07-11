@@ -34,4 +34,4 @@
 
 ## Implantação de Docker Containers em produção
 1. [Introdução a execução de docker containers em produção](Introdução-a-execução-de-docker-containers-em-produção)
-2. [Criação-de-uma-conta-na-DigitalOcean-para-implantar-aplicações-conteinerizadas](Criação de uma conta na DigitalOcean para implantar aplicações conteinerizadas)
+2. [Criação-de-uma-conta-na-DigitalOcean](Criação de uma conta na DigitalOcean)
