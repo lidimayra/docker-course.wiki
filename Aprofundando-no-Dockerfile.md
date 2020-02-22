@@ -1,7 +1,7 @@
 Este tópico aborda a sintaxe do Dockerfile e boas práticas.
 
 ## Acoplar as instruções `RUN`
-- Cada comando `RUN` executará o comando na camada gravável do container e commitar o container como uma nova imagem
+- Cada comando `RUN` executará o comando na camada gravável do container e commitará o container como uma nova imagem
 - Esta nova imagem é usada para o pŕoximo passo no Dockerfile. Então cada instrução `RUN` cria uma nova camada na imagem
 - É recomendado acoplar as instruções `RUN` em um Dockerfile para reduzir o número de camadas criadas.
 
